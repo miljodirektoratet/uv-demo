@@ -7,8 +7,10 @@ version: 2
 updates:
   # NOTE: GitHub Actions dependencies not included to many conflicts with zizmor scans.
 
-  # Python dependencies (pip ecosystem for uv projects)
-  - package-ecosystem: pip
+  # Python dependencies (uv ecosystem)
+  # Dependabot has announced support for uv, but there are some use cases that are not
+  # yet working. See astral-sh/uv#2512 for updates.
+  - package-ecosystem: uv
     directory: /
     rebase-strategy: auto
     target-branch: main
