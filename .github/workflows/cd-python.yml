@@ -32,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09   # v5.1.0
       with:
         fetch-depth: 0   # Required for setuptools-scm
         persist-credentials: false
@@ -52,7 +52,7 @@ jobs:
 
     steps:
     - name: Download built artifact to dist/
-      uses: actions/download-artifact@v5
+      uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0   # v5.0.0
       with:
         name: Packages
         path: dist
@@ -76,7 +76,7 @@ jobs:
 
     steps:
     - name: Download built artifact to dist/
-      uses: actions/download-artifact@v5
+      uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0   # v5.0.0
       with:
         name: Packages
         path: dist

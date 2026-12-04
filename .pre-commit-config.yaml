@@ -31,7 +31,7 @@ repos:
     exclude: ^pyproject\.toml$|^\.safety-project\.ini$
   - id: pretty-format-yaml
     args: [--autofix, --indent, '2']
-    exclude: ^\.github/dependabot\.yml$
+    exclude: ^\.github/dependabot\.yml$|^\.github/workflows/.*\.yml$
 
 - repo: https://github.com/astral-sh/uv-pre-commit
   rev: 0.9.15
