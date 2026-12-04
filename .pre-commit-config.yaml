@@ -28,7 +28,7 @@ repos:
   hooks:
   - id: pretty-format-toml
     args: [--autofix]
-    exclude: ^pyproject\.toml$|^\.safety-project\.ini$
+    exclude: ^pyproject\.toml$|^\.safety-project\.ini$|^uv\.lock$
   - id: pretty-format-yaml
     args: [--autofix, --indent, '2']
     exclude: ^\.github/dependabot\.yml$|^\.github/workflows/.*\.yml$
@@ -50,6 +50,7 @@ repos:
   hooks:
   - id: mypy
     args: [--ignore-missing-imports]
+    exclude: ^uv\.lock$
 
 - repo: https://github.com/Yelp/detect-secrets
   rev: v1.5.0
