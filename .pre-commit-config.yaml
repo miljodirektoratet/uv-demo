@@ -9,7 +9,6 @@ repos:
 - repo: https://github.com/pre-commit/pre-commit-hooks
   rev: v6.0.0
   hooks:
-      # File Validation
   - id: check-added-large-files
   - id: check-json
     exclude: \.vscode/.*|\.devcontainer/.*
@@ -19,14 +18,11 @@ repos:
   - id: end-of-file-fixer
     exclude: ^\.safety-project\.ini$
   - id: trailing-whitespace
-          # Code Quality
   - id: check-case-conflict
   - id: check-builtin-literals
   - id: check-docstring-first
-          # Security
   - id: detect-private-key
 
-          # File validation
 - repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks
   rev: v2.15.0
   hooks:
@@ -35,9 +31,8 @@ repos:
     exclude: ^pyproject\.toml$|^\.safety-project\.ini$
   - id: pretty-format-yaml
     args: [--autofix, --indent, '2']
-    exclude: ^\.github/dependabot\.yml$
+    exclude: ^\.github/dependabot\.yml$|^\.github/workflows/.*\.yml$
 
-          # Code Quality
 - repo: https://github.com/astral-sh/uv-pre-commit
   rev: 0.9.15
   hooks:
@@ -61,23 +56,25 @@ repos:
   hooks:
   - id: detect-secrets
 
-        # Notebook Quality
-- repo: https://github.com/nbQA-dev/nbQA
-  rev: 1.9.1
-  hooks:
-  - id: nbqa-ruff
-    args: [--fix, --exit-non-zero-on-fix]
-    additional_dependencies: [ruff==0.13.3]
-  - id: nbqa-ruff-format
-    additional_dependencies: [ruff==0.13.3]
-  - id: nbqa-mypy
-    args: [--ignore-missing-imports]
-    additional_dependencies: [mypy==1.18.2]
+# # Notebook Quality
+# - repo: https://github.com/nbQA-dev/nbQA
+#   rev: 1.9.1
+#   hooks:
+#   - id: nbqa-ruff
+#     args: [--fix, --exit-non-zero-on-fix]
+#     additional_dependencies: [ruff==0.13.3]
+#   - id: nbqa-ruff-format
+#     additional_dependencies: [ruff==0.13.3]
+#   - id: nbqa-mypy
+#     args: [--ignore-missing-imports]
+#     additional_dependencies: [mypy==1.18.2]
 
-- repo: https://github.com/kynan/nbstripout
-  rev: 0.8.2
-  hooks:
-  - id: nbstripout
+# - repo: https://github.com/kynan/nbstripout
+#   rev: 0.8.2
+#   hooks:
+#   - id: nbstripout
+#     files: ^notebooks/.*\.ipynb$
+
 # Docker
 # - repo: https://github.com/hadolint/hadolint
 # rev: v2.14.0

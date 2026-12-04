@@ -22,6 +22,7 @@ coverage.xml
 # Documentation
 docs/
 *.md
+!README.md
 {% if include_notebooks -%}
 
 # Jupyter notebooks (exclude from production builds)
