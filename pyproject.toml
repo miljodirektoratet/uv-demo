@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
   {name = "Willeke A'Campo", email = "willeke.acampo@miljodir.no"}
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.12,<3.15"
 dependencies = []
 dynamic = ["version"]
 
